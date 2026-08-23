@@ -2,9 +2,11 @@
 
 **Spark Engine** is a free, open-source 3D game engine written in C++23. Originally designed for first-person shooters, Spark Engine is evolving into a general-purpose engine supporting FPS, RPG, MMO, open-world, and other genres. It ships with a multi-backend RHI (DirectX 11/12, Vulkan, OpenGL, Metal, NullRHI), global illumination, GPU-driven rendering, mesh shaders, DXR ray tracing, Jolt Physics, XAudio2 spatial audio, AngelScript hot-reload scripting with visual scripting and Shader Graph, an EnTT-based ECS architecture, an ImGui visual editor with dockable panels, and HeroEngine-inspired features including seamless world streaming, area-based server architecture, and collaborative multi-user editing.
 
-> **v1.0.0 Released** — SparkEngine's first official release. Production-ready core systems with active feature development.
+> **Release hardening in progress** — SparkEngine is currently source-usable,
+> but no versioned release has been published. The repository's readiness gates
+> distinguish implemented features from verified, supported release claims.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/Working/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -12,7 +14,7 @@
 
 | Platform | Status | Compiler |
 |----------|--------|----------|
-| Windows 10+ | Primary | MSVC v143 (VS 2022), v144 (VS 2026) |
+| Windows 10+ | Primary | MSVC v143 (VS 2022), v145 (VS 2026) |
 | Linux x64 | Experimental | GCC 13+, Clang 17+ |
 | macOS 11+ | Experimental | Apple Clang with C++23 |
 
@@ -32,14 +34,16 @@ footprint, and the build toggles that move the needle.
 - **Networking** — UDP client/server, entity replication, client-side prediction, lag compensation (hitbox rewinding), delta snapshots. [HeroEngine-inspired MMO architecture](Area-Server-Architecture) with AreaServers, WorldServer, seamless entity migration, and dynamic load balancing.
 - **Editor** — ImGui-powered visual editor with 59 dockable panels: scene hierarchy, inspector, gizmos, [Shader Graph](Shader-Graph) material editor, [visual script editor](Visual-Scripting), cinematic sequencer, dialogue editor, AI debugger, command palette (Ctrl+P), collaborative multi-user editing, and 200+ debug console commands.
 
-## Downloads
+## Get the Source
 
-Release and nightly binaries are published from the canonical `Working` branch:
+There are no supported release or nightly binary downloads yet. Clone the
+canonical repository and follow the [Build Guide](Build-Guide). CI artifacts,
+when present, are diagnostic snapshots for a specific run rather than releases.
 
-- [Windows Release (x64)](https://github.com/Krilliac/SparkEngine/releases/latest/download/SparkEngine-Windows-Release.zip)
-- [Windows Debug (x64)](https://github.com/Krilliac/SparkEngine/releases/latest/download/SparkEngine-Windows-Debug.zip)
-- [Linux Release (x64)](https://github.com/Krilliac/SparkEngine/releases/latest/download/SparkEngine-Linux-Release.tar.gz)
-- [Linux Debug (x64)](https://github.com/Krilliac/SparkEngine/releases/latest/download/SparkEngine-Linux-Debug.tar.gz)
+```bash
+git clone --recurse-submodules https://github.com/Krilliac/SparkEngine.git
+cd SparkEngine
+```
 
 ## Where to Start
 
@@ -64,7 +68,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/Working/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/README.md)
 
 ## Code Quality
 
@@ -80,19 +84,19 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/Working/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/a814836dee0b894b26eab96dfbdd3f33c3e797be/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 
 <!-- AUTO:stats -->
 | Metric | Count |
 |--------|-------|
-| Header files | 945 |
+| Header files | 952 |
 | ECS Components | 79 |
 | Engine System Classes | 75 |
 | Editor Panels | 64 |
-| Test files | 535 |
-| Test cases | 6308+ |
+| Test files | 548 |
+| Test cases | 6446+ |
 | Wiki pages | 198 |
-| *Last synced* | *2026-08-23 05:58* |
+| *Last synced* | *2026-08-23 13:11* |
 <!-- /AUTO:stats -->

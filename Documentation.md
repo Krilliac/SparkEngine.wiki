@@ -27,16 +27,16 @@ This is the stable documentation entry point used by [sparkengine.dev](https://s
 - [API Reference](API-Reference) — generated symbol, class, function, enum, macro, file, and hierarchy indexes.
 - [Build Guide](Build-Guide) — supported toolchains, prerequisites, presets, and troubleshooting.
 - [Dependencies](Dependencies) — bundled and system dependencies plus audit references.
-- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/Working/docs/status/PROJECT_STATUS.md).
+- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/status/PROJECT_STATUS.md).
 
 ## Canonical sources
 
-- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/Working/wiki)
-- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/Working/docs)
+- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/a814836dee0b894b26eab96dfbdd3f33c3e797be/wiki)
+- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs)
 - [Full navigation](_Sidebar)
 
-Documentation describes the `Working` branch unless a page explicitly names a release or historical snapshot.
+Documentation describes the `Working` branch unless a page explicitly names a historical snapshot. It does not imply that a versioned release exists.
 
 ## Source & Freshness
 
-This index is maintained in `wiki/Documentation.md` and published from the exact `Working` revision shown in the GitHub Wiki footer.
+This index is maintained in `wiki/Documentation.md`; publication pins repository links and the footer to the exact source commit.

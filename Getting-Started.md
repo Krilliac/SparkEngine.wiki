@@ -228,8 +228,8 @@ After a successful build:
 build/
 ├── bin/
 │   ├── SparkEngine.exe      # Main engine executable
-│   ├── SparkConsole.exe     # Debug console (Windows) — see [SparkConsole](SparkConsole)
-│   ├── SparkEditor.exe      # Visual editor (Windows) — see [SparkEditor](SparkEditor)
+│   ├── SparkConsole.exe     # Debug console (Windows) — see [SparkConsole](../gameplay-tools/SparkConsole.md)
+│   ├── SparkEditor.exe      # Visual editor (Windows) — see [SparkEditor](../gameplay-tools/SparkEditor.md)
 │   ├── SparkShaderCompiler.exe  # Shader compilation tool
 │   ├── SparkTests           # Unit test runner (when BUILD_TESTS=ON)
 │   └── SparkGame.dll        # Default game module
@@ -310,7 +310,7 @@ Example:
 
 Once the engine is running, you should see the editor interface:
 
-![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/Working/docs/screenshots/editor-overview.png)
+![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/screenshots/editor-overview.png)
 
 *SparkEditor with docked panels — Material Editor, Physics tools, Scene View, Inspector, and Asset Browser.*
 
