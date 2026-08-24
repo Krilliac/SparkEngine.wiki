@@ -6,7 +6,7 @@
 > but no versioned release has been published. The repository's readiness gates
 > distinguish implemented features from verified, supported release claims.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/6a3f090df110dab21f268d385b9fe3a5b77fe01e/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -68,7 +68,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/a814836dee0b894b26eab96dfbdd3f33c3e797be/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/6a3f090df110dab21f268d385b9fe3a5b77fe01e/docs/README.md)
 
 ## Code Quality
 
@@ -84,19 +84,19 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/a814836dee0b894b26eab96dfbdd3f33c3e797be/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/6a3f090df110dab21f268d385b9fe3a5b77fe01e/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 
 <!-- AUTO:stats -->
 | Metric | Count |
 |--------|-------|
-| Header files | 952 |
+| Header files | 958 |
 | ECS Components | 79 |
 | Engine System Classes | 75 |
 | Editor Panels | 64 |
-| Test files | 548 |
-| Test cases | 6446+ |
+| Test files | 551 |
+| Test cases | 6533+ |
 | Wiki pages | 198 |
-| *Last synced* | *2026-08-23 13:11* |
+| *Last synced* | *2026-08-24 09:56* |
 <!-- /AUTO:stats -->
