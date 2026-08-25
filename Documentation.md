@@ -27,12 +27,12 @@ This is the stable documentation entry point used by [sparkengine.dev](https://s
 - [API Reference](API-Reference) — generated symbol, class, function, enum, macro, file, and hierarchy indexes.
 - [Build Guide](Build-Guide) — supported toolchains, prerequisites, presets, and troubleshooting.
 - [Dependencies](Dependencies) — bundled and system dependencies plus audit references.
-- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/8fdc19f7d6f17e215757bf804abc812746623dfe/docs/status/PROJECT_STATUS.md).
+- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/status/PROJECT_STATUS.md).
 
 ## Canonical sources
 
-- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/8fdc19f7d6f17e215757bf804abc812746623dfe/wiki)
-- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/8fdc19f7d6f17e215757bf804abc812746623dfe/docs)
+- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/wiki)
+- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs)
 - [Full navigation](_Sidebar)
 
 Documentation describes the `Working` branch unless a page explicitly names a historical snapshot. It does not imply that a versioned release exists.
