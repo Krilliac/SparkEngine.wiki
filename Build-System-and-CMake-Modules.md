@@ -430,7 +430,7 @@ docs/sync-wiki.sh check              # Dry-run: report what's stale
 cd docs && ./generate-docs.sh
 ```
 
-See the [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/90beff767c40351e13e082d023eaabc5090b7d8d/docs/README.md) and the [Doc Tooling page](https://github.com/Krilliac/SparkEngine/blob/90beff767c40351e13e082d023eaabc5090b7d8d/docs/tooling/README.md) for full documentation tooling details.
+See the [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/README.md) and the [Doc Tooling page](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/tooling/README.md) for full documentation tooling details.
 
 ## CI/CD (GitHub Actions)
 

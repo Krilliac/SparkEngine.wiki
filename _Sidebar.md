@@ -223,5 +223,5 @@
 - [Macro Index](Macro-Index)
 - [File Tree](File-Tree)
 - [Class Hierarchy](Class-Hierarchy)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/90beff767c40351e13e082d023eaabc5090b7d8d/docs/README.md)
-- [Doc Tooling & Doxygen](https://github.com/Krilliac/SparkEngine/blob/90beff767c40351e13e082d023eaabc5090b7d8d/docs/tooling/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/README.md)
+- [Doc Tooling & Doxygen](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/tooling/README.md)
