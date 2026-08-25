@@ -6,7 +6,7 @@
 > but no versioned release has been published. The repository's readiness gates
 > distinguish implemented features from verified, supported release claims.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/c1341e72beead74096a28997c6401462c722dcad/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -68,7 +68,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/c1341e72beead74096a28997c6401462c722dcad/docs/README.md)
 
 ## Code Quality
 
@@ -84,19 +84,19 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/d60edd39f1426c00d51ccc61cb29613a1ae116b4/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/c1341e72beead74096a28997c6401462c722dcad/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 
 <!-- AUTO:stats -->
 | Metric | Count |
 |--------|-------|
-| Header files | 965 |
+| Header files | 981 |
 | ECS Components | 79 |
 | Engine System Classes | 75 |
 | Editor Panels | 64 |
-| Test files | 556 |
-| Test cases | 6599+ |
+| Test files | 557 |
+| Test definitions | 6719 |
 | Wiki pages | 198 |
-| *Last synced* | *2026-08-25 07:18* |
+| *Last synced* | *2026-08-25 13:48* |
 <!-- /AUTO:stats -->

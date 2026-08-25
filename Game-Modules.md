@@ -68,6 +68,7 @@ All ten are auto-discovered at CMake configure time via `GameModules/*/CMakeList
 
 - **Source:** `GameModules/SparkGameOpenWorld/Source/`
 - **Wires:** [Large World Support](Large-World-Support) (origin rebasing + seamless streaming), [Day/Night Cycle and Weather](Day-Night-Cycle-and-Weather), [Terrain and Procedural Generation](Terrain-and-Procedural-Generation), [HLOD and World Partition](HLOD-And-World-Partition).
+- **Playable loop:** entering a point of interest records discovery; fast-travel POIs unlock immediately, and teleports/travel synchronize the active biome used by wildlife and dynamic events.
 
 ## SparkGamePlatformer
 
@@ -82,6 +83,7 @@ All ten are auto-discovered at CMake configure time via `GameModules/*/CMakeList
 
 - **Source:** `GameModules/SparkGameRTS/Source/`
 - **Wires:** [AI](AI-and-Navigation) (flocking + director), [Event System](Event-System), [Audio](Audio), weather, [Destruction System](Destruction-System).
+- **Playable loop:** selection is backed by the live unit roster, while move/stop/hold commands and queued waypoints drive unit state and deterministic map-space movement.
 
 ## SparkGameRacing
 
