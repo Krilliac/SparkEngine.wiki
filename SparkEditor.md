@@ -2,7 +2,7 @@
 
 The SparkEditor is an ImGui-based visual editor with 59 specialized dockable panels for creating and editing game content. It provides a full-featured workspace for [scene editing](Scene-Management), material authoring with [Shader Graph](Shader-Graph), [visual scripting](Visual-Scripting) (60 node types), [animation](Animation) timelines, [cinematic sequencing](Cinematic-Sequencer), AI/dialogue/ability/destruction editors, debugging, profiling, and [collaborative multi-user editing](Collaborative-Editing) (HeroEngine-inspired node locking and presence awareness). Features include a command palette (Ctrl+P), full undo/redo, play-mode editing, layout save/load, theming, and a plugin system (built-in + DLL).
 
-![SparkEditor default layout](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-overview.png)
+![SparkEditor default layout](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout — Hierarchy, Scene View, Inspector, Asset Browser, and Console panels with the Spark Professional dark theme.*
 
@@ -10,29 +10,29 @@ The SparkEditor is an ImGui-based visual editor with 59 specialized dockable pan
 
 On first launch, a welcome screen introduces the core panels and offers quick actions:
 
-![Welcome screen](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-welcome.png)
+![Welcome screen](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-welcome.png)
 
 ### Window Menu — All Available Panels
 
 Additional panels can be enabled from the **Window** menu at any time:
 
-![Window menu showing all panels](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-window-menu.png)
+![Window menu showing all panels](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-window-menu.png)
 
 ### File Menu
 
-![File menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-file-menu.png)
+![File menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-file-menu.png)
 
 ### GameObject Menu
 
 Create entities with pre-configured components:
 
-![GameObject creation menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-gameobject-menu.png)
+![GameObject creation menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-gameobject-menu.png)
 
 ### FPS Tools Menu
 
 Weapon editor, spawn points, objectives, explosives, and cover points:
 
-![FPS Tools menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/8a7da821d3690f859aabf25656dfcd5ccfa3cbdd/docs/screenshots/editor-fpstools-menu.png)
+![FPS Tools menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/90beff767c40351e13e082d023eaabc5090b7d8d/docs/screenshots/editor-fpstools-menu.png)
 
 **Source:** `SparkEditor/Source/`
 
@@ -464,6 +464,17 @@ String table editor for [multi-language support](Localization).
 - Save file location management
 
 **Source:** `SparkEditor/Source/Panels/SaveSystemPanel.cpp` (141 lines)
+
+### Region Map Editor
+
+The Region Map Editor discovers every Terrafront continent lattice declared by
+`Assets/MMOFPS/Data/continents.json`. Switching maps is disabled while the
+current map has unsaved edits. Save validates the serialized document with the
+strict JSON parser, refreshes that selected map's sibling `.bak`, and atomically
+replaces only its declared region file, so an interrupted write cannot truncate
+the live lattice.
+
+**Source:** `SparkEditor/Source/Panels/RegionMapEditorPanel.h`
 
 ### Spline Editor Panel
 
