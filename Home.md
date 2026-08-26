@@ -6,7 +6,7 @@
 > but no versioned release has been published. The repository's readiness gates
 > distinguish implemented features from verified, supported release claims.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/b216fc2a8ce45243345e8a8436c27db3d6085cec/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/342892b0e8deac7f5cdde47f77a619a7ac085229/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -68,7 +68,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/b216fc2a8ce45243345e8a8436c27db3d6085cec/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/342892b0e8deac7f5cdde47f77a619a7ac085229/docs/README.md)
 
 ## Code Quality
 
@@ -84,7 +84,7 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/b216fc2a8ce45243345e8a8436c27db3d6085cec/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/342892b0e8deac7f5cdde47f77a619a7ac085229/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 
@@ -98,5 +98,5 @@ SparkEngine is licensed under the [Spark Open License](https://github.com/Krilli
 | Test files | 565 |
 | Test definitions | 6759 |
 | Wiki pages | 198 |
-| *Last synced* | *2026-08-25 19:03* |
+| *Last synced* | *2026-08-25 19:25* |
 <!-- /AUTO:stats -->
