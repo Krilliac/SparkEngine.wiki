@@ -12,7 +12,7 @@ SparkEngine is a free, open-source 3D game engine written in C++23. It started a
 
 ### Is SparkEngine free?
 
-Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/52fb2e02c012263abf197adeb2137b1e99228712/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
+Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/e59435773d46d15545bf28edfb2c46725edd4a97/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
 
 ### What platforms does SparkEngine support?
 
