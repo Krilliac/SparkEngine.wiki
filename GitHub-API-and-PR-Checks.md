@@ -92,4 +92,4 @@ gh pr checks --fail-fast
 - [Build Optimizations](Build-Optimizations) — `--log-failed`, `--watch` caveats, `--parallel $(nproc)` for rebuilds
 - [CI Reproducible Builds](CI-Reproducible-Builds) — job ↔ command table
 - [Workflow Patterns](Workflow-Patterns) — post-push verification flow
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/ad9e03cf3cca8d5a9801cef4cc84ecdead8be2be/CLAUDE.md) — "Post-PR checks" section
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/d7d1b07e1306fde075c4d39f03ab4ab7bd596c1a/CLAUDE.md) — "Post-PR checks" section
