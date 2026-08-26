@@ -6,11 +6,11 @@
 >
 > **Platform/Backend Scope:** All supported platforms and backends
 
-The canonical change history is maintained in [`CHANGELOG.md`](https://github.com/Krilliac/SparkEngine/blob/e59435773d46d15545bf28edfb2c46725edd4a97/CHANGELOG.md) beside the source. No versioned release has been published yet.
+The canonical change history is maintained in [`CHANGELOG.md`](https://github.com/Krilliac/SparkEngine/blob/2741af8682988bb91d7a382ddb380b7fd17a5692/CHANGELOG.md) beside the source. No versioned release has been published yet.
 
-- [Read the complete changelog](https://github.com/Krilliac/SparkEngine/blob/e59435773d46d15545bf28edfb2c46725edd4a97/CHANGELOG.md)
-- [Release readiness and current status](https://github.com/Krilliac/SparkEngine/blob/e59435773d46d15545bf28edfb2c46725edd4a97/docs/readiness/ENGINE_READINESS_HANDOFF.md)
-- [Review the current project status](https://github.com/Krilliac/SparkEngine/blob/e59435773d46d15545bf28edfb2c46725edd4a97/docs/status/PROJECT_STATUS.md)
+- [Read the complete changelog](https://github.com/Krilliac/SparkEngine/blob/2741af8682988bb91d7a382ddb380b7fd17a5692/CHANGELOG.md)
+- [Release readiness and current status](https://github.com/Krilliac/SparkEngine/blob/2741af8682988bb91d7a382ddb380b7fd17a5692/docs/readiness/ENGINE_READINESS_HANDOFF.md)
+- [Review the current project status](https://github.com/Krilliac/SparkEngine/blob/2741af8682988bb91d7a382ddb380b7fd17a5692/docs/status/PROJECT_STATUS.md)
 
 This stable wiki page exists for website navigation and points at the canonical change history.
 
