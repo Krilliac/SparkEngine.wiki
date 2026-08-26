@@ -85,4 +85,4 @@ git diff --quiet || git commit -am "docs: regen after rebase"
 - [Build Optimizations](Build-Optimizations) — pre-rebase branch-delta check
 - [Workflow Patterns](Workflow-Patterns) — the full rebase → verify → push flow
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks)
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/342892b0e8deac7f5cdde47f77a619a7ac085229/CLAUDE.md) — "Git Sync Workflow" section
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/807f809024ecf0552c8903d04cb6c2d6b5919703/CLAUDE.md) — "Git Sync Workflow" section

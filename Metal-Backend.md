@@ -1,6 +1,6 @@
 # Metal Backend
 
-**Experimental** macOS backend using Apple's Metal API directly (not via MoltenVK). The implementation is header-designed today — the `.mm` implementation file is the active piece of work on the Tier-1 roadmap; see the [Feature Roadmap](https://github.com/Krilliac/SparkEngine/blob/342892b0e8deac7f5cdde47f77a619a7ac085229/docs/plans/FEATURE_ROADMAP.md).
+**Experimental** macOS backend using Apple's Metal API directly (not via MoltenVK). The implementation is header-designed today — the `.mm` implementation file is the active piece of work on the Tier-1 roadmap; see the [Feature Roadmap](https://github.com/Krilliac/SparkEngine/blob/807f809024ecf0552c8903d04cb6c2d6b5919703/docs/plans/FEATURE_ROADMAP.md).
 
 ## Overview
 
@@ -51,7 +51,7 @@ Selected by `RHIFactory::GetRecommendedBackend()` on macOS *when the Metal `.mm`
 - **Experimental:** the `.mm` implementation and pipeline state plumbing.
 - **Planned:** full ray-tracing pipeline integration, argument buffers, tile shaders, MetalFX.
 
-See [PROJECT_STATUS.md](https://github.com/Krilliac/SparkEngine/blob/342892b0e8deac7f5cdde47f77a619a7ac085229/docs/status/PROJECT_STATUS.md) for the authoritative maturity table.
+See [PROJECT_STATUS.md](https://github.com/Krilliac/SparkEngine/blob/807f809024ecf0552c8903d04cb6c2d6b5919703/docs/status/PROJECT_STATUS.md) for the authoritative maturity table.
 
 ## Related
 
