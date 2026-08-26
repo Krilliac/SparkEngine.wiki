@@ -10,17 +10,17 @@ SparkEngine ships starter templates and reference game modules in the main repos
 
 ## Starter templates
 
-- [Empty Project](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/Templates/EmptyProject)
-- [FPS Starter](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/Templates/FPSStarter)
-- [Multiplayer Arena](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/Templates/MultiplayerArena)
-- [Platformer Kit](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/Templates/PlatformerKit)
-- [RPG Starter](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/Templates/RPGStarter)
+- [Empty Project](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/Templates/EmptyProject)
+- [FPS Starter](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/Templates/FPSStarter)
+- [Multiplayer Arena](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/Templates/MultiplayerArena)
+- [Platformer Kit](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/Templates/PlatformerKit)
+- [RPG Starter](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/Templates/RPGStarter)
 
 See [Project Templates](Project-Templates) for selection and usage guidance.
 
 ## Reference modules
 
-The [Game Modules catalog](Game-Modules) covers the base, FPS, MMO, MMOFPS, RPG, ARPG, RTS, racing, platformer, open-world, and visual-scripting modules. Browse their source under [`GameModules/`](https://github.com/Krilliac/SparkEngine/tree/319bbac9c787c5a3e70e39da356d99712a18e01d/GameModules).
+The [Game Modules catalog](Game-Modules) covers the base, FPS, MMO, MMOFPS, RPG, ARPG, RTS, racing, platformer, open-world, and visual-scripting modules. Browse their source under [`GameModules/`](https://github.com/Krilliac/SparkEngine/tree/8ba454b8eb2f842104cf8625204e282a8ad7ce34/GameModules).
 
 ## Related walkthroughs
 
