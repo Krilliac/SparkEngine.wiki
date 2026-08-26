@@ -9,10 +9,10 @@
 The maintained example catalog is split between [starter templates](Samples) and [game modules](Game-Modules).
 
 - Begin with [Quick-Start Tutorial](Quick-Start-Tutorial) for a guided runnable example.
-- Use [FPS Starter](https://github.com/Krilliac/SparkEngine/tree/f1b908ac385d2996f00690682c2a72ad9937398c/Templates/FPSStarter) for an FPS-oriented project.
-- Use [Multiplayer Arena](https://github.com/Krilliac/SparkEngine/tree/f1b908ac385d2996f00690682c2a72ad9937398c/Templates/MultiplayerArena) with the [Multiplayer Quick Start](Multiplayer-Quick-Start).
-- Browse [`Assets/`](https://github.com/Krilliac/SparkEngine/tree/f1b908ac385d2996f00690682c2a72ad9937398c/Assets) for engine-side sample scenes and scripts.
-- Browse [`GameModules/`](https://github.com/Krilliac/SparkEngine/tree/f1b908ac385d2996f00690682c2a72ad9937398c/GameModules) for complete genre-specific integration slices.
+- Use [FPS Starter](https://github.com/Krilliac/SparkEngine/tree/97f8e47e41e359b66250ec14226ad6f57a9c9f41/Templates/FPSStarter) for an FPS-oriented project.
+- Use [Multiplayer Arena](https://github.com/Krilliac/SparkEngine/tree/97f8e47e41e359b66250ec14226ad6f57a9c9f41/Templates/MultiplayerArena) with the [Multiplayer Quick Start](Multiplayer-Quick-Start).
+- Browse [`Assets/`](https://github.com/Krilliac/SparkEngine/tree/97f8e47e41e359b66250ec14226ad6f57a9c9f41/Assets) for engine-side sample scenes and scripts.
+- Browse [`GameModules/`](https://github.com/Krilliac/SparkEngine/tree/97f8e47e41e359b66250ec14226ad6f57a9c9f41/GameModules) for complete genre-specific integration slices.
 
 Examples track the `Working` branch and should be built with the same revision as the engine.
 
