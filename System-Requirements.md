@@ -221,7 +221,7 @@ These CMake toggles materially change the runtime footprint:
 | `BUILD_TESTS` | ON | Removes SparkTests from the build entirely |
 | `BUILD_GAME_MODULES` | ON | Build just the engine exe, no game DLLs |
 
-See [CLAUDE.md](https://github.com/Krilliac/SparkEngine/blob/97f8e47e41e359b66250ec14226ad6f57a9c9f41/CLAUDE.md) Build section for the full list.
+See [CLAUDE.md](https://github.com/Krilliac/SparkEngine/blob/52fb2e02c012263abf197adeb2137b1e99228712/CLAUDE.md) Build section for the full list.
 
 ## Troubleshooting
 

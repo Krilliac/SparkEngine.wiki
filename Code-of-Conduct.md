@@ -6,9 +6,9 @@
 >
 > **Platform/Backend Scope:** Project-wide
 
-SparkEngine's contributor community follows the repository's canonical [`CODE_OF_CONDUCT.md`](https://github.com/Krilliac/SparkEngine/blob/97f8e47e41e359b66250ec14226ad6f57a9c9f41/CODE_OF_CONDUCT.md).
+SparkEngine's contributor community follows the repository's canonical [`CODE_OF_CONDUCT.md`](https://github.com/Krilliac/SparkEngine/blob/52fb2e02c012263abf197adeb2137b1e99228712/CODE_OF_CONDUCT.md).
 
-- [Read the complete Code of Conduct](https://github.com/Krilliac/SparkEngine/blob/97f8e47e41e359b66250ec14226ad6f57a9c9f41/CODE_OF_CONDUCT.md)
+- [Read the complete Code of Conduct](https://github.com/Krilliac/SparkEngine/blob/52fb2e02c012263abf197adeb2137b1e99228712/CODE_OF_CONDUCT.md)
 - [Contributing guide](Contributing)
 - [Report a security issue](https://github.com/Krilliac/SparkEngine/security/advisories/new)
 
