@@ -6,11 +6,11 @@
 >
 > **Platform/Backend Scope:** All supported platforms and backends
 
-The canonical roadmap is maintained in [`docs/plans/FEATURE_ROADMAP.md`](https://github.com/Krilliac/SparkEngine/blob/6c20bc861b3faef8ea0949fb204dcbb546bbb2b5/docs/plans/FEATURE_ROADMAP.md). It distinguishes implemented capability, active work, planned work, and research so forward-looking material is not presented as shipped functionality.
+The canonical roadmap is maintained in [`docs/plans/FEATURE_ROADMAP.md`](https://github.com/Krilliac/SparkEngine/blob/fd53e218aa336347c3a4abf5240d142405f8585d/docs/plans/FEATURE_ROADMAP.md). It distinguishes implemented capability, active work, planned work, and research so forward-looking material is not presented as shipped functionality.
 
-- [Feature roadmap](https://github.com/Krilliac/SparkEngine/blob/6c20bc861b3faef8ea0949fb204dcbb546bbb2b5/docs/plans/FEATURE_ROADMAP.md)
-- [Project status](https://github.com/Krilliac/SparkEngine/blob/6c20bc861b3faef8ea0949fb204dcbb546bbb2b5/docs/status/PROJECT_STATUS.md)
-- [Engine readiness handoff](https://github.com/Krilliac/SparkEngine/blob/6c20bc861b3faef8ea0949fb204dcbb546bbb2b5/docs/readiness/ENGINE_READINESS_HANDOFF.md)
+- [Feature roadmap](https://github.com/Krilliac/SparkEngine/blob/fd53e218aa336347c3a4abf5240d142405f8585d/docs/plans/FEATURE_ROADMAP.md)
+- [Project status](https://github.com/Krilliac/SparkEngine/blob/fd53e218aa336347c3a4abf5240d142405f8585d/docs/status/PROJECT_STATUS.md)
+- [Engine readiness handoff](https://github.com/Krilliac/SparkEngine/blob/fd53e218aa336347c3a4abf5240d142405f8585d/docs/readiness/ENGINE_READINESS_HANDOFF.md)
 - [Open issues](https://github.com/Krilliac/SparkEngine/issues)
 
 For completed changes and the unreleased change history, use the [Changelog](Changelog).
