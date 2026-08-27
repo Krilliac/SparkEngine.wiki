@@ -40,7 +40,7 @@ ctest --test-dir build/macos-release --output-on-failure
 - [CI Reproducible Builds](CI-Reproducible-Builds) — commands matching continuous integration.
 - [Troubleshooting](Troubleshooting) — common configure, build, runtime, and graphics failures.
 
-The authoritative preset definitions are in [`CMakePresets.json`](https://github.com/Krilliac/SparkEngine/blob/8ba454b8eb2f842104cf8625204e282a8ad7ce34/CMakePresets.json).
+The authoritative preset definitions are in [`CMakePresets.json`](https://github.com/Krilliac/SparkEngine/blob/6c20bc861b3faef8ea0949fb204dcbb546bbb2b5/CMakePresets.json).
 
 ## Source & Freshness
 
