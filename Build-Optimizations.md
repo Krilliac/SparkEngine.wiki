@@ -120,4 +120,4 @@ CI uses compiler caches to speed up incremental builds: ccache on the Linux jobs
 - [Git Rebase Conflicts](Git-Rebase-Conflicts) — conflict resolution strategies
 - [CI Reproducible Builds](CI-Reproducible-Builds) — per-job local reproduction commands
 - [Workflow Patterns](Workflow-Patterns) — pre-push and session-start checklists
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/936a8401bf153b5e1c374aa0707fd408addf4588/CLAUDE.md) — "Build" toggle list
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/16f41eb6ad5d3f1277b16feaaf3c6c6a7f61cedb/CLAUDE.md) — "Build" toggle list
