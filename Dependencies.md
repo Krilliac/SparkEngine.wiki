@@ -14,7 +14,7 @@ SparkEngine combines bundled third-party libraries with platform SDKs and option
 - [Third-Party Library Evaluation](Third-Party-Library-Evaluation) — evaluated alternatives and integration notes.
 - [System Requirements](System-Requirements) — compiler, SDK, driver, and runtime requirements.
 - [Build System and CMake Modules](Build-System-and-CMake-Modules) — discovery and feature toggles.
-- [`ThirdParty/`](https://github.com/Krilliac/SparkEngine/tree/16f41eb6ad5d3f1277b16feaaf3c6c6a7f61cedb/ThirdParty) — bundled dependency source and shims.
+- [`ThirdParty/`](https://github.com/Krilliac/SparkEngine/tree/ec6571705957b6918a78cdef8f60d2ff205d43c4/ThirdParty) — bundled dependency source and shims.
 
 ## Core technology
 
