@@ -269,7 +269,7 @@ When an attacker modifies a specific function:
 Run tests:
 ```bash
 cmake --build build --config Release
-cd build && ctest --output-on-failure
+cd build && ctest --output-on-failure --no-tests=error
 # Or run directly:
 ./build/linux-gcc-release/bin/SparkTests 2>&1 | grep MemoryIntegrity
 ```
@@ -295,7 +295,7 @@ Active in **all builds** (Debug and Release). Protection must be present in ship
 
 ## See Also
 
-- [Networking](Networking) — Network security, packet encryption, connection tokens
+- [Networking](Networking) — Endpoint containment and legacy XOR/FNV prototypes
 - [Scripting with AngelScript](Scripting-with-AngelScript) — Script sandbox enforcement
 - [Gameplay Systems](Gameplay-Systems) — Ability, inventory, and quest systems
 - [Testing](Testing) — Test framework and running tests

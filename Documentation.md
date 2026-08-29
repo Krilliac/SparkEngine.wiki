@@ -4,9 +4,9 @@
 >
 > **Thread Context:** Not applicable — documentation index
 >
-> **Platform/Backend Scope:** All supported platforms and backends
+> **Platform/Backend Scope:** These docs describe implementation and experimental paths. The only declared product set is the blocked, uncertified `stable-v1` C++ module slice: Windows 11 x64/MSVC v143, D3D11/Windows NullRHI.
 
-This is the stable documentation entry point used by [sparkengine.dev](https://sparkengine.dev/). SparkEngine's documentation is authored with the engine source, published to this GitHub Wiki, and also packaged into the website's repository-driven documentation bundle.
+This is the canonical documentation entry point used by [sparkengine.dev](https://sparkengine.dev/). SparkEngine's documentation is authored with the engine source, published to this GitHub Wiki, and also packaged into the website's repository-driven documentation bundle.
 
 ## Start here
 
@@ -25,14 +25,14 @@ This is the stable documentation entry point used by [sparkengine.dev](https://s
 - [Tutorials](Tutorials) — guided first-project, editor, gameplay, and multiplayer walkthroughs.
 - [Samples](Samples) and [Examples](Examples) — starter templates and reference game modules.
 - [API Reference](API-Reference) — generated symbol, class, function, enum, macro, file, and hierarchy indexes.
-- [Build Guide](Build-Guide) — supported toolchains, prerequisites, presets, and troubleshooting.
+- [Build Guide](Build-Guide) — documented toolchains, prerequisites, presets, and troubleshooting.
 - [Dependencies](Dependencies) — bundled and system dependencies plus audit references.
-- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/ad9c3c1953ccc41a9c540b2caebf03cec7fa56ec/docs/status/PROJECT_STATUS.md).
+- [Roadmap](Roadmap), [Changelog](Changelog), and [project status](https://github.com/Krilliac/SparkEngine/blob/92957bc50ded8293762ddb2f725e13265edb66b8/docs/status/PROJECT_STATUS.md).
 
 ## Canonical sources
 
-- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/ad9c3c1953ccc41a9c540b2caebf03cec7fa56ec/wiki)
-- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/ad9c3c1953ccc41a9c540b2caebf03cec7fa56ec/docs)
+- [Repository wiki source](https://github.com/Krilliac/SparkEngine/tree/92957bc50ded8293762ddb2f725e13265edb66b8/wiki)
+- [Documentation source](https://github.com/Krilliac/SparkEngine/tree/92957bc50ded8293762ddb2f725e13265edb66b8/docs)
 - [Full navigation](_Sidebar)
 
 Documentation describes the `Working` branch unless a page explicitly names a historical snapshot. It does not imply that a versioned release exists.

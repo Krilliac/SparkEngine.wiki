@@ -4,11 +4,17 @@
 >
 > **Thread Context:** Not applicable — build workflow
 >
-> **Platform/Backend Scope:** Windows primary; Linux and macOS experimental
+> **Platform/Backend Scope:** The only declared release profile is blocked and
+> uncertified `stable-v1` on Windows 11 x64/MSVC v143 with D3D11 and Windows
+> NullRHI, plus the required Windows products enumerated in readiness. Windows 10,
+> other toolchains/backends, Linux, and macOS are development
+> or experimental paths outside it.
 
-## Supported build path
+## Documented build paths
 
-SparkEngine requires CMake 3.25+ and a C++23-capable compiler. Windows 10+ with MSVC is the primary platform; Linux and macOS support is experimental.
+SparkEngine requires CMake 3.25+ and a C++23-capable compiler. The in-profile
+candidate path is Windows 11 x64 with MSVC v143; Windows 10, Linux, and macOS
+instructions document development builds rather than release support.
 
 Choose the preset for the host platform and use its matching build directory:
 
@@ -16,31 +22,31 @@ Choose the preset for the host platform and use its matching build directory:
 # Windows
 cmake --preset windows-release
 cmake --build --preset windows-release
-ctest --test-dir build/windows-release -C Release --output-on-failure
+ctest --test-dir build/windows-release -C Release --output-on-failure --no-tests=error
 ```
 
 ```bash
 # Linux
 cmake --preset linux-gcc-release
 cmake --build --preset linux-gcc-release
-ctest --test-dir build/linux-gcc-release --output-on-failure
+ctest --test-dir build/linux-gcc-release --output-on-failure --no-tests=error
 
 # macOS
 cmake --preset macos-release
 cmake --build --preset macos-release
-ctest --test-dir build/macos-release --output-on-failure
+ctest --test-dir build/macos-release --output-on-failure --no-tests=error
 ```
 
 ## Read before building
 
 - [Getting Started](Getting-Started) — prerequisites and the normal build sequence.
-- [System Requirements](System-Requirements) — supported hardware and platforms.
+- [System Requirements](System-Requirements) — build requirements, development paths, and the narrow release boundary.
 - [Build System and CMake Modules](Build-System-and-CMake-Modules) — presets, options, and CMake architecture.
 - [Cross-Compilation and Wine Testing](Cross-Compilation-Wine-Testing) — Windows-target builds from Linux.
 - [CI Reproducible Builds](CI-Reproducible-Builds) — commands matching continuous integration.
 - [Troubleshooting](Troubleshooting) — common configure, build, runtime, and graphics failures.
 
-The authoritative preset definitions are in [`CMakePresets.json`](https://github.com/Krilliac/SparkEngine/blob/ad9c3c1953ccc41a9c540b2caebf03cec7fa56ec/CMakePresets.json).
+The authoritative preset definitions are in [`CMakePresets.json`](https://github.com/Krilliac/SparkEngine/blob/92957bc50ded8293762ddb2f725e13265edb66b8/CMakePresets.json).
 
 ## Source & Freshness
 

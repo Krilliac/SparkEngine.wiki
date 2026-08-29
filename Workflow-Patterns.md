@@ -83,7 +83,7 @@ cmake --preset linux-gcc-release 2>&1 | tail -20
 cmake --build build --config Release --parallel $(nproc) 2>&1 | tail -30
 
 # 4. Tests (catches regressions)
-cd build && ctest --output-on-failure && cd ..
+cd build && ctest --output-on-failure --no-tests=error && cd ..
 
 # 5. Docs (catches stale auto-generated content)
 docs/update-all-docs.sh
@@ -199,4 +199,4 @@ Skipping steps 4-5 means starting each session without accumulated knowledge. Sk
 - [Build Optimizations](Build-Optimizations)
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks)
 - [CI Reproducible Builds](CI-Reproducible-Builds)
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/ad9c3c1953ccc41a9c540b2caebf03cec7fa56ec/CLAUDE.md)
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/92957bc50ded8293762ddb2f725e13265edb66b8/CLAUDE.md)

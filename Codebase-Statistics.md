@@ -1,6 +1,8 @@
 # Codebase Statistics
 
-Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-27.
+Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-29.
+This source inventory is not readiness evidence. The `stable-v1` Windows 11
+x64 profile remains blocked and uncertified in `docs/site/readiness.json`.
 
 ## Code Volume
 
@@ -8,35 +10,31 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 
 | Section | Lines |
 |---------|------:|
-| **SparkEngine/Source** | 309864 |
-| **SparkEditor/Source** | 109161 |
-| **GameModules** | 142985 |
-| **External services** | 11028 |
+| **SparkEngine/Source** | 313745 |
+| **SparkEditor/Source** | 109363 |
+| **GameModules** | 143040 |
+| **External services** | 11178 |
 | **Asset pipeline** | 2399 |
-| **Tests** | 166374 |
+| **Tests** | 170761 |
 | **SparkConsole/src** | 1633 |
 | **SparkShaderCompiler/src** | 588 |
-| **Total C++ (excl. ThirdParty)** | **~754130** |
+| **Total C++ (excl. ThirdParty)** | **~763936** |
 
 ### File Counts
 
 | Category | Count |
 |----------|------:|
-| Header files (.h/.hpp) | 1000 |
-| Implementation files (.cpp) | 1463 |
+| Header files (.h/.hh/.hpp/.hxx/.inl) | 1051 |
+| Implementation files (.c/.cc/.cpp/.cxx/.mm) | 1535 |
 | HLSL shader files | 42 |
 | GLSL shader files | 14 |
 | AngelScript files (.as) | 1 |
-| Test files (.cpp) | 575 |
+| Test-bearing implementation files (.cpp/.mm) | 576 |
 | Wiki pages (.md) | 198 |
 
-### Code Density
+### Largest Top-Level Source Section
 
-| Metric | Value |
-|--------|-------|
-| Average lines per .cpp file | ~709 |
-| Average lines per .h file | ~581 |
-| Largest codebase section | Graphics (119441 lines — 38% of SparkEngine/Source) |
+Graphics contains 119471 lines, or 38% of `SparkEngine/Source`. This is a source-inventory measurement, not runtime coverage or support evidence.
 
 ## SparkEngine/Source Breakdown
 
@@ -44,29 +42,29 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 
 | Subsystem | Lines | % of Source |
 |-----------|------:|:----------:|
-| Graphics | 119441 | 38.5% |
-| Engine (all subsystems) | 86036 | 27.7% |
-| Utils | 42397 | 13.6% |
-| Core | 29413 | 9.4% |
+| Graphics | 119471 | 38.0% |
+| Engine (all subsystems) | 87626 | 27.9% |
+| Utils | 44097 | 14.0% |
+| Core | 29974 | 9.5% |
 | Physics | 10814 | 3.4% |
 | Audio | 6090 | 1.9% |
 | Input | 3953 | 1.2% |
 | SceneManager | 2241 | 0.7% |
 | Enums | 1423 | 0.4% |
-| Game | 2794 | 0.9% |
+| Game | 2794 | 0.8% |
 | Camera | 999 | 0.3% |
 
 ### Engine Subsystems (SparkEngine/Source/Engine/)
 
 | Subsystem | Lines |
 |-----------|------:|
-| Networking | 14543 |
+| Networking | 14943 |
 | AI | 13490 |
-| ECS | 8381 |
+| ECS | 8447 |
 | Gameplay | 7755 |
-| Animation | 6700 |
+| Animation | 6705 |
 | Scripting | 5093 |
-| SaveSystem | 2847 |
+| SaveSystem | 3471 |
 | UI | 2522 |
 | Streaming | 2009 |
 | Editor | 1737 |
@@ -91,26 +89,29 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 
 | Metric | Count |
 |--------|------:|
-| Component header files | 17 |
-| Component struct definitions | 75 |
+| Concrete component-group headers (`Engine/ECS/Components/*Components.h`) | 17 |
+| Struct declarations in those headers | 79 |
 | ECS systems | 25 |
 | Execution order | Physics → Animation → AI → Audio → Lifecycle → Render |
+
+Component provenance: this declaration inventory scans only the concrete
+`*Components.h` files and matches whitespace-tolerant `struct` declarations.
+It does not measure registration, runtime use, support, or readiness.
 
 ## Editor Metrics
 
 | Metric | Count |
 |--------|------:|
-| Editor panel classes | 65 |
-| Total editor lines | 109161 |
+| `*Panel.h` class inventory | 65 |
+| Total editor lines | 109363 |
 
 ## Testing Metrics
 
 | Metric | Count |
 |--------|------:|
-| Test files | 575 |
-| TEST() definitions | 6893 |
-| Subsystems covered | All major |
-| Sanitizer coverage | ASan + UBSan + LSan + TSan + MSan |
+| Test files | 576 |
+| TEST() definitions | 6963 |
+| Configured sanitizer workflow lanes | ASan + UBSan + LSan + TSan + MSan |
 
 ## Build System Metrics
 
@@ -120,12 +121,15 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 | ENABLE_* feature toggles | 22 |
 | Game modules | 11 |
 | SDK public headers | 15 |
-| Supported compilers | MSVC v143/v145, GCC 13+, Clang 17+, Apple Clang, MinGW-w64 |
+| Documented build compiler paths | MSVC v143/v145, GCC 13+, Clang 17+, Apple Clang, MinGW-w64 |
 | Platforms | Windows, Linux, macOS (experimental) |
 
 ## Third-Party Dependencies
 
-### Git Submodules
+### Audited Dependency Inventory
+
+`ThirdParty/dependencies.lock` is the authoritative manifest. This selected
+inventory is implementation evidence, not support certification.
 
 | Library | Path | Purpose |
 |---------|------|---------|
@@ -135,20 +139,16 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 | AngelScript | `ThirdParty/Scripting/angelscript-mirror` | Scripting VM |
 | miniz | `ThirdParty/Utils/miniz` | Compression |
 | Recast Navigation | `ThirdParty/AI/recastnavigation` | NavMesh pathfinding |
-
-### Embedded Libraries
-
-| Library | Purpose |
-|---------|---------|
-| DirectXTK | DirectX 11 toolkit |
-| Assimp | 3D model import (FBX, glTF) |
-| ImGuizmo | 3D editor gizmos |
-| imnodes | Node graph editor |
-| GLM | Math library |
-| RapidJSON | JSON parsing |
-| spdlog | Structured logging |
-| stb | Image loading |
-| miniaudio | Cross-platform audio fallback |
+| SDL2 | `ThirdParty/SDL2` | Experimental non-Windows window/input path |
+| tinyobjloader | `ThirdParty/Utils/tinyobjloader` | OBJ import |
+| stb_image | `ThirdParty/Utils/stb` | Image import |
+| cgltf | `ThirdParty/Utils/cgltf` | glTF import |
+| miniaudio | `ThirdParty/Audio/miniaudio` | Linked XAudio2-stub implementation surface; not the active audio-factory fallback |
+| nlohmann/json | `ThirdParty/Utils/json` | JSON parsing when available |
+| tinyexr | `ThirdParty/Utils/tinyexr` | EXR import |
+| zstd | `ThirdParty/Utils/zstd` | Compression path |
+| VulkanMemoryAllocator | `ThirdParty/VulkanMemoryAllocator` | Experimental Vulkan allocation path |
+| glad | `ThirdParty/glad` | Experimental OpenGL loader |
 
 ## Largest Files
 
@@ -157,14 +157,14 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 | File | Lines |
 |------|------:|
 | `OpenGLDevice.cpp` | 2160 |
-| `CrashHandler.cpp` | 2085 |
+| `CrashHandler.cpp` | 2093 |
+| `SaveSystem.cpp` | 2036 |
 | `VulkanDevice.cpp` | 1991 |
-| `ModuleManager.cpp` | 1777 |
+| `ModuleManager.cpp` | 1848 |
+| `NetworkConnection.cpp` | 1678 |
 | `EngineSettings.cpp` | 1623 |
 | `PostProcessingPipeline.cpp` | 1602 |
-| `NetworkConnection.cpp` | 1594 |
 | `D3D12Device.cpp` | 1593 |
-| `SaveSystem.cpp` | 1563 |
 | `D3D11Device.cpp` | 1543 |
 
 ### SparkEngine .h Files (by line count)
@@ -172,15 +172,15 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 | File | Lines |
 |------|------:|
 | `RenderGraph.h` | 1427 |
+| `Telemetry.h` | 1390 |
 | `GraphicsEngine.h` | 1260 |
 | `JsonUtils.h` | 1087 |
 | `EngineSettings.h` | 1080 |
-| `NetworkManager.h` | 898 |
+| `NetworkManager.h` | 920 |
 | `ECSystems.h` | 846 |
 | `PhysicsTypes.h` | 828 |
 | `MeshClusterSystem.h` | 824 |
 | `SVGRenderer.h` | 803 |
-| `DataTableSystem.h` | 800 |
 
 ### SparkEditor .cpp Files (by line count)
 
@@ -190,12 +190,12 @@ Comprehensive metrics and analysis of the SparkEngine codebase. Updated 2026-08-
 | `EditorUI.cpp` | 2247 |
 | `JSONSceneSerializer.cpp` | 2010 |
 | `VisualScriptPanel.cpp` | 1773 |
+| `CollaborativeEditSession.cpp` | 1670 |
 | `BuildPipeline.cpp` | 1659 |
-| `CollaborativeEditSession.cpp` | 1613 |
 | `PerformanceProfiler.cpp` | 1609 |
 | `EditorTheme.cpp` | 1587 |
 | `HierarchyPanel.cpp` | 1524 |
-| `ProjectSettingsPanel.cpp` | 1501 |
+| `ProjectSettingsPanel.cpp` | 1503 |
 
 ## Shader Inventory
 
