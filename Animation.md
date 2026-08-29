@@ -2,7 +2,7 @@
 
 SparkEngine contains runtime skeletal-animation types and evaluators for bone hierarchies, state machines, multi-layer blending, inverse kinematics, and root-motion extraction.
 
-> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/92957bc50ded8293762ddb2f725e13265edb66b8/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. This page documents source-level runtime surfaces, not a certified animation authoring or import workflow.
+> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/2cd35661a093b5bf566f06d06d7a24ad5d8f5945/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. This page documents source-level runtime surfaces, not a certified animation authoring or import workflow.
 
 **Source:** `SparkEngine/Source/Engine/Animation/AnimationSystem.h`
 
