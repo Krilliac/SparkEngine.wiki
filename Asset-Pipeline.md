@@ -2,7 +2,7 @@
 
 SparkEngine's `AssetPipeline` wires runtime loading, streaming, caching, and management for mesh, texture, and WAV audio assets. It provides synchronous and asynchronous entry points, an LRU cache with configurable memory budgets, hot reloading for development, and background streaming threads. Other asset kinds named by its enums and data structures are schema surfaces, not implemented `LoadAsset()` branches.
 
-> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/2cd35661a093b5bf566f06d06d7a24ad5d8f5945/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. Source presence and format parsing do not certify a format, backend, or authoring workflow for release use.
+> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/a26785b3ea8ff2964912d12700c612349ebdbbf1/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. Source presence and format parsing do not certify a format, backend, or authoring workflow for release use.
 
 **Source:** `SparkEngine/Source/Graphics/AssetPipeline.h`
 
