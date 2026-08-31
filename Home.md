@@ -9,7 +9,7 @@
 > D3D11/Windows NullRHI + C++ module/SparkGameFPS slice, together with the
 > required Windows editor and delivery-tool products enumerated in readiness.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -73,7 +73,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/657e14797161cd90444889f9341095de69a06be8/docs/README.md)
 
 ## Code Quality
 
@@ -89,7 +89,7 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/657e14797161cd90444889f9341095de69a06be8/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 

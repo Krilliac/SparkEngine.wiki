@@ -2,7 +2,7 @@
 
 SparkEditor is a required Windows build product and authoring surface in the blocked and uncertified `stable-v1` profile. Its source inventory contains 65 `*Panel.h` classes; registration and default visibility are separate metrics. Rotate/scale gizmo application and complete undo/redo coverage remain open under `EDT-210`. Collaboration, visual scripting, plugin breadth, and non-Windows editor paths remain experimental or outside the profile.
 
-![SparkEditor default layout](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-overview.png)
+![SparkEditor default layout](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout — Hierarchy, Scene View, Inspector, Asset Browser, and Console panels with the Spark Professional dark theme.*
 
@@ -10,29 +10,29 @@ SparkEditor is a required Windows build product and authoring surface in the blo
 
 On first launch, a welcome screen introduces the core panels and offers quick actions:
 
-![Welcome screen](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-welcome.png)
+![Welcome screen](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-welcome.png)
 
 ### Window Menu — All Available Panels
 
 Additional panels can be enabled from the **Window** menu at any time:
 
-![Window menu showing all panels](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-window-menu.png)
+![Window menu showing all panels](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-window-menu.png)
 
 ### File Menu
 
-![File menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-file-menu.png)
+![File menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-file-menu.png)
 
 ### GameObject Menu
 
 Create entities with pre-configured components:
 
-![GameObject creation menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-gameobject-menu.png)
+![GameObject creation menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-gameobject-menu.png)
 
 ### FPS Tools Menu
 
 Weapon editor, spawn points, objectives, explosives, and cover points:
 
-![FPS Tools menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/03ba61ea1b92edcff6724167e91ab4b9af6f3ac8/docs/screenshots/editor-fpstools-menu.png)
+![FPS Tools menu](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-fpstools-menu.png)
 
 **Source:** `SparkEditor/Source/`
 
