@@ -345,7 +345,7 @@ Example:
 
 Once the engine is running, you should see the editor interface:
 
-![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/657e14797161cd90444889f9341095de69a06be8/docs/screenshots/editor-overview.png)
+![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/3019b28ac7331e7345d5a0d33505d4a87fc22914/docs/screenshots/editor-overview.png)
 
 *SparkEditor with docked panels — Material Editor, Physics tools, Scene View, Inspector, and Asset Browser.*
 
