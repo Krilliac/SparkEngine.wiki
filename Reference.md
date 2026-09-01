@@ -6,7 +6,7 @@
 >
 > **Platform/Backend Scope:** Navigation index only; each linked reference declares its own platform/backend scope, and some describe experimental or out-of-profile surfaces.
 >
-> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/7e163c6392bf00e446c601dcd14b55dd62598654/docs/site/readiness.json) is blocked and uncertified. Inclusion in this index does not make an API, format, tool, platform, or backend supported; follow the linked page's limitations and the readiness contract.
+> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/5906ecd3b7214ebc277313fc0eafd01e7fc0bfa1/docs/site/readiness.json) is blocked and uncertified. Inclusion in this index does not make an API, format, tool, platform, or backend supported; follow the linked page's limitations and the readiness contract.
 
 This page is the `/reference` navigation entry point.
 
