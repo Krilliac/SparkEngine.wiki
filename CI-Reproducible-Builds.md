@@ -179,4 +179,4 @@ See the project's MinGW/Wine setup notes for the full toolchain install (`tools/
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks) — fetching the failing logs
 - [Build Optimizations](Build-Optimizations) — CI workflow speedups
 - [Workflow Patterns](Workflow-Patterns) — pre-push checklist
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/69bb98ce9c07146b0ea55ad63431742f916fe74f/CLAUDE.md) — "CI jobs summary" table
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/CLAUDE.md) — "CI jobs summary" table

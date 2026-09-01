@@ -199,4 +199,4 @@ Skipping steps 4-5 means starting each session without accumulated knowledge. Sk
 - [Build Optimizations](Build-Optimizations)
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks)
 - [CI Reproducible Builds](CI-Reproducible-Builds)
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/69bb98ce9c07146b0ea55ad63431742f916fe74f/CLAUDE.md)
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/CLAUDE.md)

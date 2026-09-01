@@ -2,7 +2,7 @@
 
 The `SceneManager` handles loading, saving, and manipulating scenes at runtime. Scenes are stored as JSON files with a hierarchical node structure. The SceneManager is the single point of truth for the live scene graph.
 
-> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/69bb98ce9c07146b0ea55ad63431742f916fe74f/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. This page describes source-level scene behavior, including paths that are outside that profile, and does not certify a release or platform.
+> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. This page describes source-level scene behavior, including paths that are outside that profile, and does not certify a release or platform.
 
 **Source:** `SparkEngine/Source/SceneManager/SceneManager.h`
 
