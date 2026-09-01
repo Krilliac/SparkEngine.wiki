@@ -56,7 +56,7 @@ When compiled, the factory can select Metal and call `Metal::CreateDevice()`. Th
 - **Blocked:** backend/shader/pass parity, resource-lifetime, golden-scene, performance, driver, and packaged-macOS proof.
 - **Planned:** full ray-tracing pipeline integration, argument buffers, tile shaders, MetalFX.
 
-See [PROJECT_STATUS.md](https://github.com/Krilliac/SparkEngine/blob/692798fc42c0df682ab05cb2b090df671d2d15aa/docs/status/PROJECT_STATUS.md) for the authoritative maturity table.
+See [PROJECT_STATUS.md](https://github.com/Krilliac/SparkEngine/blob/24cf4531d1f154153a18c4ecf947df3423765e35/docs/status/PROJECT_STATUS.md) for the authoritative maturity table.
 
 ## Related
 

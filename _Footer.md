@@ -1,2 +1,2 @@
 ---
-Published from [`692798fc42c0`](https://github.com/Krilliac/SparkEngine/commit/692798fc42c0df682ab05cb2b090df671d2d15aa). Edit the canonical source in [`wiki/`](https://github.com/Krilliac/SparkEngine/tree/692798fc42c0df682ab05cb2b090df671d2d15aa/wiki).
+Published from [`24cf4531d1f1`](https://github.com/Krilliac/SparkEngine/commit/24cf4531d1f154153a18c4ecf947df3423765e35). Edit the canonical source in [`wiki/`](https://github.com/Krilliac/SparkEngine/tree/24cf4531d1f154153a18c4ecf947df3423765e35/wiki).
