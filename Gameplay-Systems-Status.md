@@ -6,7 +6,7 @@
 >
 > **Platform/Backend Scope:** Cross-platform source inventory. Networking is conditional (`ENABLE_NETWORKING`, ON by default); backend and platform support must be read from the release profile rather than inferred from source presence. VR registers but ships as an OpenXR stub backend.
 >
-> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/3019b28ac7331e7345d5a0d33505d4a87fc22914/docs/site/readiness.json) is blocked and uncertified. This page inventories source, lifecycle-call, and test-file surfaces, including experimental and out-of-profile capabilities; it is not a support matrix, passing-test report, or release claim.
+> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/692798fc42c0df682ab05cb2b090df671d2d15aa/docs/site/readiness.json) is blocked and uncertified. This page inventories source, lifecycle-call, and test-file surfaces, including experimental and out-of-profile capabilities; it is not a support matrix, passing-test report, or release claim.
 
 ## Overview
 
