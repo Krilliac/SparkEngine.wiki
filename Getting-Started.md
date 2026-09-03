@@ -345,7 +345,7 @@ Example:
 
 Once the engine is running, you should see the editor interface:
 
-![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/docs/screenshots/editor-overview.png)
+![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/c39a2bf1908f5914cec2efda7f8273e8e4baa245/docs/screenshots/editor-overview.png)
 
 *SparkEditor with docked panels — Material Editor, Physics tools, Scene View, Inspector, and Asset Browser.*
 
@@ -475,8 +475,11 @@ sudo dnf install libX11-devel mesa-libGL-devel
 **Fix:** Format your code before committing:
 
 ```bash
-find SparkEngine/Source SparkEditor/Source SparkConsole/src SparkShaderCompiler/src GameModules/SparkGame/Source \
-  -name '*.h' -o -name '*.cpp' | xargs clang-format -i
+find SparkEngine/Source GameModules SparkEditor/Source SparkConsole/src SparkShaderCompiler/src \
+     SparkBuild/src SparkInstaller/src SparkDaemon/src SparkServer/src SparkGateway/src \
+     SparkCooker/src SparkWorker/src SparkAutomation/src SparkLauncher/src Tests \
+  -not -path '*/Metal/*' \( -name '*.h' -o -name '*.hpp' -o -name '*.cpp' \) \
+  | xargs clang-format -i
 ```
 
 ### Build Succeeds but Engine Crashes on Startup

@@ -33,12 +33,12 @@ docs/sync-wiki.sh sync
 git add -u && git commit --amend --no-edit
 ```
 
-## Rule 2 — Stat counters in README / CLAUDE.md / `.claude/index.md`
+## Rule 2 — Stat counters in README / CLAUDE.md
 
 These files have hardcoded counts (test cases, panels, components). Like wiki AUTO: sections, they are written by scripts:
 
 - `docs/update-readme-badges.sh` → README.md
-- `docs/update-context.sh` → CLAUDE.md, `.claude/index.md`
+- `docs/update-context.sh` → CLAUDE.md
 
 Resolution is identical: take upstream, then regenerate with `docs/update-all-docs.sh`.
 
@@ -85,4 +85,4 @@ git diff --quiet || git commit -am "docs: regen after rebase"
 - [Build Optimizations](Build-Optimizations) — pre-rebase branch-delta check
 - [Workflow Patterns](Workflow-Patterns) — the full rebase → verify → push flow
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks)
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/CLAUDE.md) — "Git Sync Workflow" section
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/c39a2bf1908f5914cec2efda7f8273e8e4baa245/CLAUDE.md) — "Git Sync Workflow" section

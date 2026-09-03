@@ -164,8 +164,8 @@ Every session should start in this exact order before doing anything else:
 1. `git fetch origin Working && git log --oneline HEAD..origin/Working | wc -l` — assess how far behind.
 2. `git rebase origin/Working` — sync with upstream.
 3. Resolve any rebase conflicts (see [Git Rebase Conflicts](Git-Rebase-Conflicts)).
-4. `cat .claude/index.md` — load persistent context.
-5. Read any knowledge files relevant to the current task.
+4. `cat wiki/_Sidebar.md` — load persistent context from the wiki.
+5. Read the wiki pages relevant to the current task.
 6. **Bloat check** — run before touching anything:
    ```bash
    find SparkEngine/Source SparkEditor/Source SparkConsole/src GameModules \
@@ -199,4 +199,4 @@ Skipping steps 4-5 means starting each session without accumulated knowledge. Sk
 - [Build Optimizations](Build-Optimizations)
 - [GitHub API and PR Checks](GitHub-API-and-PR-Checks)
 - [CI Reproducible Builds](CI-Reproducible-Builds)
-- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/d28a2711b403bbbd1966d5fc76f4509dd5790ea1/CLAUDE.md)
+- [Project conventions (CLAUDE.md)](https://github.com/Krilliac/SparkEngine/blob/c39a2bf1908f5914cec2efda7f8273e8e4baa245/CLAUDE.md)
