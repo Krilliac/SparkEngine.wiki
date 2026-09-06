@@ -6,11 +6,11 @@
 >
 > **Platform/Backend Scope:** Source-history coverage; not a release support matrix
 
-The canonical change history is maintained in [`CHANGELOG.md`](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/CHANGELOG.md) beside the source. No versioned release has been published yet; the `stable-v1` profile remains blocked and uncertified.
+The canonical change history is maintained in [`CHANGELOG.md`](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/CHANGELOG.md) beside the source. No versioned release has been published yet; the `stable-v1` profile remains blocked and uncertified.
 
-- [Read the complete changelog](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/CHANGELOG.md)
-- [Release readiness and current status](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/docs/readiness/ENGINE_READINESS_HANDOFF.md)
-- [Review the current project status](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/docs/status/PROJECT_STATUS.md)
+- [Read the complete changelog](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/CHANGELOG.md)
+- [Release readiness and current status](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/readiness/ENGINE_READINESS_HANDOFF.md)
+- [Review the current project status](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/status/PROJECT_STATUS.md)
 
 This stable wiki page exists for website navigation and points at the canonical change history.
 

@@ -223,7 +223,7 @@ graphics toggle rather than presenting it as a working build reduction:
 | `BUILD_TESTS` | ON | Removes SparkTests from the build entirely |
 | `BUILD_GAME_MODULES` | ON | Omits in-tree game-module targets; editor, tools, and other enabled products remain |
 
-See [CLAUDE.md](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/CLAUDE.md) Build section for the full list.
+See [CLAUDE.md](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/CLAUDE.md) Build section for the full list.
 
 ## Troubleshooting
 

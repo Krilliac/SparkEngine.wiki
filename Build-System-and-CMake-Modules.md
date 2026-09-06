@@ -425,13 +425,13 @@ docs/sync-wiki.sh check              # Dry-run: report what's stale
 cd docs && ./generate-docs.sh
 ```
 
-See the [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/docs/README.md) and the [Doc Tooling page](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/docs/tooling/README.md) for full documentation tooling details.
+See the [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/README.md) and the [Doc Tooling page](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/tooling/README.md) for full documentation tooling details.
 
 ## CI/CD (GitHub Actions)
 
 ### build.yml
 
-Runs on pushes to `main`, `develop`, `Working`, `feature/**`, `claude/**`, and `release/**`; pull requests targeting `main`, `develop`, or `Working`; and manual dispatch.
+Runs on pushes to `main`, `develop`, `Working`, and `release/**`; pull requests targeting `main`, `develop`, or `Working`; and manual dispatch. Topic branches (`claude/**`, `codex/**`, `feature/**`) are covered by the pull-request trigger only, so a push to one of them no longer queues the matrix a second time.
 
 #### CI Job Matrix
 

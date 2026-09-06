@@ -369,7 +369,7 @@ void RenderScoreboard(const std::vector<PlayerScore>& scores)
 
 Do not use the old `SparkEngine.exe --server`, `--connect`, `--port`, or `--name` commands: the engine executable does not implement those options. Its runtime selectors are `-game <module>`, `-manifest <path>`, and `-headless`/`-dedicated`; those selectors do not configure a complete client/server session for this tutorial.
 
-For source development, implement and test the `NetworkManager` calls in the selected module or use the separate server surface with its own documented configuration. Keep experiments on loopback unless a development LAN endpoint explicitly names a canonical RFC1918 interface and prefix. The current UDP protocol is unauthenticated and unencrypted, so do not send credentials, expose it to hostile networks, open firewall rules, or configure port forwarding from this guide. See [SECURITY.md](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/SECURITY.md) for the containment boundary.
+For source development, implement and test the `NetworkManager` calls in the selected module or use the separate server surface with its own documented configuration. Keep experiments on loopback unless a development LAN endpoint explicitly names a canonical RFC1918 interface and prefix. The current UDP protocol is unauthenticated and unencrypted, so do not send credentials, expose it to hostile networks, open firewall rules, or configure port forwarding from this guide. See [SECURITY.md](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/SECURITY.md) for the containment boundary.
 
 ## 13. Deployment Status
 

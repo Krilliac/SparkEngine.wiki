@@ -20,7 +20,7 @@ SparkEngine is a free, open-source 3D game engine written in C++23. It started a
 
 ### Is SparkEngine free?
 
-Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/4fec0297f8dc27ddf2b4cf8f0235f908c160820a/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
+Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
 
 ### What platforms does SparkEngine support?
 
@@ -247,7 +247,7 @@ be linked elsewhere but is not the factory's cross-platform fallback.
 
 ### Does SparkEngine support mods?
 
-An experimental [Mod System](Mod-System) handles discovery, load order, dependency checks, and enable/disable toggling. The editor includes a Modding Panel, but mod delivery is outside `stable-v1`.
+An experimental [Mod System](Mod-System) handles discovery, load order, dependency checks, and enable/disable toggling. The editor's Modding Panel scans a mods directory, enables/disables mods, and reloads them through the engine `ModSystem` (it is no longer a placeholder), but mod delivery is outside `stable-v1`.
 
 ### What asset extensions does the pipeline recognize?
 
@@ -290,7 +290,10 @@ Check which job failed:
 The VS2026 and macOS jobs are job-level advisory. MinGW is a manual
 `workflow_dispatch` development lane rather than a required push gate. The
 `clang-tidy` job is a dependency of `required-ci-gate` (even though individual
-diagnostics may be advisory), so its job/configuration outcome is blocking. See
+diagnostics may be advisory), so its job/configuration outcome is blocking. Note
+that no branch protection or ruleset is active on `Working` today, so
+`required-ci-gate` is a post-hoc publication gate rather than a merge gate
+(`CI-100`). See
 [Contributing](Contributing) for the full CI overview.
 
 ### Where do I get help?
