@@ -428,5 +428,5 @@ Check frame timing in the output log. Compare across changes to catch regression
 - [Profiler and Debugging](Profiler-and-Debugging) — Detailed profiling guide
 - [Performance Profiling Guide](Performance-Profiling-Guide) — Frame profiling workflows
 - [Rendering and Graphics](Rendering-and-Graphics) — Graphics pipeline details
-- [Dynamic Quality Scaler](Rendering-and-Graphics#quality-presets) — Auto quality adjustment
+- [Quality Presets](Rendering-and-Graphics#quality-presets) — Auto quality adjustment
 - [Troubleshooting](Troubleshooting) — Performance-related issues

@@ -375,7 +375,7 @@ mirrored into `SparkConsole.exe` once `Logger::InstallDefaultSinks` runs.
 
 Once the engine is running, you should see the editor interface:
 
-![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/screenshots/editor-overview.png)
+![SparkEditor interface](https://raw.githubusercontent.com/Krilliac/SparkEngine/2b03dc7971488b003beb97b965207c1b5d3cde49/docs/screenshots/editor-overview.png)
 
 *SparkEditor with docked panels — Material Editor, Physics tools, Scene View, Inspector, and Asset Browser.*
 

@@ -2,9 +2,22 @@
 
 SparkEngine's `AssetPipeline` wires runtime loading, streaming, caching, and management for mesh, texture, and WAV audio assets. It provides synchronous and asynchronous entry points, an LRU cache with configurable memory budgets, hot reloading for development, and background streaming threads. Other asset kinds named by its enums and data structures are schema surfaces, not implemented `LoadAsset()` branches.
 
-> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. Source presence and format parsing do not certify a format, backend, or authoring workflow for release use.
+> **stable-v1 support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/docs/site/readiness.json) is blocked and uncertified; its exact host is Windows 11 x64. Source presence and format parsing do not certify a format, backend, or authoring workflow for release use.
 
 **Source:** `SparkEngine/Source/Graphics/AssetPipeline.h`
+
+## Blender MMO source checkpoint
+
+The sixteen `Assets/Models/MMO` props now have distinct Blender-authored
+geometry, UVs, normals and same-name material libraries, with original paths
+and bounds preserved. Editable source, pinned authoring instructions and
+SHA-256 provenance are in [`Art/Blender/MMO`](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/Art/Blender/MMO/README.md).
+The legacy generator validates these exports before any writes and preserves
+them. CTest registers source-contract and generator regressions; sixteen
+production CPU importer cases verify the complete kit. This is a focused
+asset-quality checkpoint, not Windows/D3D11, installed-content or release
+qualification. The wider [baseline audit](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/Art/Blender/README.md) still
+requires visual and contextual review of the remaining assets.
 
 ## Architecture
 
@@ -145,6 +158,25 @@ These formats are handled by other subsystems or represented by schema; they are
 | `.spv` | SPIR-V bytecode |
 
 ## Directory Conventions
+
+### Repository integrity baseline
+
+`Assets/assets.integrity.json` records SHA-256 hashes for the first-party
+`Assets/` tree. Git treats `Assets/**` as opaque bytes (`-text`), except
+`.obj` and `.mtl` files which are text-normalized to LF (`text eol=lf`).
+The manifest hashes describe the checkout bytes after normalization. Verify
+the repository baseline and template lock completeness with:
+
+```bash
+python3 tools/asset-integrity/verify_asset_integrity.py check-all --repo-root .
+python3 tools/asset-integrity/verify_asset_integrity.py verify Assets/assets.integrity.json --root Assets
+```
+
+The explicit `--root` is authoritative; manifest metadata cannot redirect the
+scan. Verification rejects traversal and Windows path aliases, reparses,
+non-regular files, incomplete declarations, resource-limit violations, and a
+file that changes while it is read. This is a repository-content gate, not yet
+proof that the same verified snapshot was consumed by package assembly.
 
 ```
 Assets/
@@ -637,6 +669,8 @@ auto mesh = pipeline.LoadMesh("Assets/Models/weapon.gltf");
 ```
 
 `LoadGLTFStaticMesh()` is deliberately a static-mesh subset. It rejects skins, animations, morph targets, sparse accessors, non-triangle primitives, and required extensions; it does not import PBR material or texture graphs.
+
+The canonical Blender-authored static fixture lives in `Tests/Fixtures/GLTFStaticMesh/BlenderBox/` with an editable compressed `.blend`, reproducible author/export script, GLB, and hash-bound provenance. `GLTFStaticMesh_LoadsBlenderAuthoredStaticBox` exercises the production CPU loader against its nonuniform applied-transform box: exported axis-converted bounds, flat normals, all six faces' geometric-corner/UV associations, triangle winding/area, and indices. This establishes the documented static attribute contract only; D3D11 rendering, scene-node transforms, skeletal data, animation, and packaged-content certification remain separate requirements.
 
 ### Observed Model Data Handoffs
 

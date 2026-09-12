@@ -6,7 +6,7 @@
 >
 > **Platform/Backend Scope:** Source inventory only. Game-module code uses the RHI, but cross-platform and cross-backend behavior is not certified. SparkConsole IPC has Windows named-pipe code with a stdin/stdout fallback; SparkShaderCompiler source exposes D3D11, D3D12, Vulkan, and OpenGL selectors without proving artifacts on every backend.
 >
-> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/docs/site/readiness.json) is blocked and uncertified, and its exact host is Windows 11 x64. The repository contains 11 in-tree module directories; only `SparkGameFPS` is the blocked in-profile first-party candidate. The other ten are prototype, template, or showcase source surfaces outside the profile, not completed or released games.
+> **`stable-v1` support boundary:** [`stable-v1`](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/docs/site/readiness.json) is blocked and uncertified, and its exact host is Windows 11 x64. The repository contains 11 in-tree module directories; only `SparkGameFPS` is the blocked in-profile first-party candidate. The other ten are prototype, template, or showcase source surfaces outside the profile, not completed or released games.
 
 ## Overview
 

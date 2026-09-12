@@ -20,7 +20,7 @@ SparkEngine is a free, open-source 3D game engine written in C++23. It started a
 
 ### Is SparkEngine free?
 
-Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/891e00c1cb4a930a38e61da26e62f56d4af88de3/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
+Yes. SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/LICENSE) — no royalties, no fees, fully free for commercial use. The license includes anti-plagiarism protection to prevent wholesale copying without attribution.
 
 ### What platforms does SparkEngine support?
 
@@ -285,7 +285,7 @@ Check which job failed:
 | `build-linux-gcc` | GCC compilation + tests |
 | `build-linux-clang` | Clang compilation + tests |
 | `build-linux-asan` | Memory safety (ASan + UBSan) |
-| `build-windows-vs2022` | MSVC compilation + tests |
+| `build-windows-vs2022` | MSVC v143 compilation (Ninja Multi-Config + sccache) + tests |
 
 The VS2026 and macOS jobs are job-level advisory. MinGW is a manual
 `workflow_dispatch` development lane rather than a required push gate. The

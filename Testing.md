@@ -177,6 +177,31 @@ stay equal to the aggregate step's `--expected-lane` list
 Windows Debug SparkTests run is still guarded off in `build.yml` until the
 per-config timeout is measured on the runner.
 
+### SEC-120 Fuzz-Policy Checks
+
+The blocking `fuzz-policy` Linux job runs the standalone policy CMake project.
+Its structural gate and Python adversarial tests do not substitute for production
+fuzz-harness execution, so SEC-120 remains release-blocking until the documented
+entry-point targets, bounded corpora, sanitizer smoke, and scheduled campaigns
+exist. See [Fuzz Policy and Parser Security](Fuzz-Policy-and-Parser-Security).
+
+```bash
+cmake -S tools/fuzz-policy -B build/fuzz-policy
+cmake --build build/fuzz-policy --target check-fuzz-policy
+# -C is required by multi-config generators (Visual Studio) and ignored by
+# single-config ones; without it CTest reports "Not Run" on Windows.
+ctest --test-dir build/fuzz-policy --output-on-failure --no-tests=error -C Release
+```
+
+The registered checks are `FuzzPolicy` (the structural gate) and
+`FuzzPolicyAdversarial` (the hostile regression suite). They register only when
+`SPARK_ENABLE_FUZZ_POLICY_CHECKS` is on, which defaults to `BUILD_TESTS`, so an
+engine-only configure does not require Python. Release publication additionally runs
+`check_fuzz_policy.py --require-closure`, which fails today by design.
+
+For a multi-config generator such as Visual Studio, replace `Release` with the
+configuration being tested.
+
 ### Run Registered CTest Entries
 
 ```bash
@@ -478,9 +503,9 @@ Tests run automatically on every push via GitHub Actions. The CI matrix covers m
 | `build-linux-clang` | ubuntu-24.04 | Clang | Debug, Release | `-DBUILD_TESTS=ON` |
 | `build-linux-asan` | ubuntu-24.04 | GCC | Debug | ASan + UBSan + LSan |
 | `build-linux-tsan` | ubuntu-24.04 | GCC | Debug | TSan (thread races) |
-| `build-linux-msan` | ubuntu-24.04 | Clang + libc++ | Debug | MSan (`continue-on-error`) |
-| `build-windows-vs2022` | windows-latest | MSVC v143 | Debug, Release | `-DBUILD_TESTS=ON` |
-| `build-windows-vs2026` | windows-latest | MSVC v145 | Debug, Release | `continue-on-error` |
+| `build-linux-msan` | ubuntu-24.04 | Clang + MSan-instrumented libc++ 18.1.3 (built in-job, cached) | Debug | MSan + ignorelist, `-DENABLE_VULKAN=OFF`, `continue-on-error` |
+| `build-windows-vs2022` | windows-2022 | MSVC v143 | Debug, Release | Ninja Multi-Config + sccache, `-DBUILD_TESTS=ON -DBUILD_GAME_MODULES=ON` |
+| `build-windows-vs2026` | windows-2025-vs2026 | MSVC v145 | Debug, Release | Ninja Multi-Config + sccache, `continue-on-error` |
 | `build-linux-mingw-wine` | ubuntu-24.04 | MinGW-w64 + Wine | Release | `workflow_dispatch` only, `continue-on-error` |
 | `build-macos` | macos-latest | Apple Clang | Debug, Release | `continue-on-error` |
 | `coverage` | ubuntu-24.04 | GCC | Debug | `--coverage` + lcov |
@@ -651,7 +676,7 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 ## Test File Inventory
 
 <!-- AUTO:test_inventory -->
-*601 test-bearing `.cpp`/`.mm` files, 7270 source-level test definitions*
+*604 test-bearing `.cpp`/`.mm` files, 7328 source-level test definitions*
 
 | Test File | Test Definitions |
 |-----------|------------------|
@@ -819,13 +844,14 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestEcsCameraConsole` | 1 |
 | `TestEditorAutomation` | 9 |
 | `TestEditorCommands` | 8 |
-| `TestEditorCrashHandlerFilterReal` | 6 |
+| `TestEditorCrashHandlerFilterReal` | 8 |
 | `TestEditorDocumentTransition` | 7 |
 | `TestEditorGizmoTransformReal` | 6 |
 | `TestEditorLayoutManager` | 13 |
-| `TestEditorPanelsRealBackends` | 11 |
+| `TestEditorPanelsRealBackends` | 12 |
 | `TestEditorProjectMaterializationReal` | 5 |
-| `TestEditorSubsystems` | 128 |
+| `TestEditorRecovery` | 16 |
+| `TestEditorSubsystems` | 134 |
 | `TestEditorSubsystemsReal` | 16 |
 | `TestEditorUndoHierarchyReal` | 6 |
 | `TestEditorWindowManager` | 14 |
@@ -875,9 +901,9 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestFreezeDetector` | 10 |
 | `TestFreezeSystem` | 5 |
 | `TestFrustumCulling` | 11 |
-| `TestFullEngineDiagnostics` | 7 |
+| `TestFullEngineDiagnostics` | 9 |
 | `TestGLSLPipelineIntegration` | 19 |
-| `TestGLTFStaticMeshLoader` | 8 |
+| `TestGLTFStaticMeshLoader` | 9 |
 | `TestGPUClusterCulling` | 11 |
 | `TestGPUDrivenRenderer` | 14 |
 | `TestGPUDrivenRendererD3D11` | 2 |
@@ -950,10 +976,12 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestLocalizationSystem` | 6 |
 | `TestLockFreeRingAllocator` | 8 |
 | `TestLockFreeRingAllocatorReal` | 10 |
-| `TestLogger` | 18 |
+| `TestLogger` | 20 |
 | `TestLoggerSinksReal` | 4 |
 | `TestLootAndCrafting` | 11 |
+| `TestMMOAssetImport` | 16 |
 | `TestMMOCredentialSecurity` | 3 |
+| `TestMSanCanary` | 2 |
 | `TestMacOSPlatform` | 6 |
 | `TestMaterialDefinition` | 10 |
 | `TestMaterialEffects` | 5 |
@@ -977,7 +1005,7 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestModuleDependency` | 5 |
 | `TestModuleDiscovery` | 6 |
 | `TestModuleHotReload` | 12 |
-| `TestModuleLifecycleReal` | 3 |
+| `TestModuleLifecycleReal` | 7 |
 | `TestMovementSystem` | 18 |
 | `TestMovieRenderPipeline` | 11 |
 | `TestMultiISADispatch` | 7 |
@@ -993,7 +1021,7 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestNetworkIntegration` | 32 |
 | `TestNetworkInterpolation` | 12 |
 | `TestNetworkMMOIntegration` | 11 |
-| `TestNetworkManagerEdgeCases` | 35 |
+| `TestNetworkManagerEdgeCases` | 37 |
 | `TestNetworkManagerIntegration` | 34 |
 | `TestNetworkManagerOrchestration` | 27 |
 | `TestNetworkManagerReal` | 23 |
@@ -1053,7 +1081,7 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestRTHandleSystem` | 15 |
 | `TestRandomEngine` | 11 |
 | `TestRecastIntegration` | 6 |
-| `TestReflectedScene` | 7 |
+| `TestReflectedScene` | 9 |
 | `TestReflectedSceneEmissiveHierarchy` | 6 |
 | `TestReflection` | 18 |
 | `TestReflectionProbeCache` | 16 |
@@ -1170,9 +1198,9 @@ SDL2 must be built with OpenGL/GLX support (install `libgl-dev` *before* buildin
 | `TestTFServerValidation` | 15 |
 | `TestTFSocialStore` | 7 |
 | `TestTacticalPointSystem` | 4 |
-| `TestTelemetry` | 15 |
+| `TestTelemetry` | 16 |
 | `TestTelemetryPhaseFF` | 7 |
-| `TestTelemetrySpool` | 8 |
+| `TestTelemetrySpool` | 9 |
 | `TestTemplateRuntimeReal` | 7 |
 | `TestTemplatesCompile` | 43 |
 | `TestTemporalEffects` | 11 |
