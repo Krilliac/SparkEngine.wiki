@@ -1,6 +1,6 @@
 # Spark Engine
 
-**Spark Engine** is a free, open-source 3D game engine written in C++23. Originally designed for first-person shooters, Spark Engine is evolving into a general-purpose engine with a broad source inventory spanning FPS, RPG, MMO, open-world, and other genres. That inventory includes a multi-backend RHI (DirectX 11/12, Vulkan, OpenGL, Metal, NullRHI), rendering experiments, Jolt Physics, audio paths, scripting tools, an EnTT-based ECS architecture, an ImGui editor, world streaming, server architecture, and collaborative-editing prototypes. Presence in the source tree is not a support or release claim; non-profile breadth remains experimental unless the readiness contract says otherwise.
+**Spark Engine** is a free, source-available 3D game engine written in C++23. Originally designed for first-person shooters, Spark Engine is evolving into a general-purpose engine with a broad source inventory spanning FPS, RPG, MMO, open-world, and other genres. That inventory includes a multi-backend RHI (DirectX 11/12, Vulkan, OpenGL, Metal, NullRHI), rendering experiments, Jolt Physics, audio paths, scripting tools, an EnTT-based ECS architecture, an ImGui editor, world streaming, server architecture, and collaborative-editing prototypes. Presence in the source tree is not a support or release claim; non-profile breadth remains experimental unless the readiness contract says otherwise.
 
 > **Release hardening in progress** — SparkEngine is currently source-usable,
 > but no versioned release has been published. The repository's readiness gates
@@ -9,7 +9,7 @@
 > D3D11/Windows NullRHI + C++ module/SparkGameFPS slice, together with the
 > required Windows editor and delivery-tool products enumerated in readiness.
 
-![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/2b03dc7971488b003beb97b965207c1b5d3cde49/docs/screenshots/editor-overview.png)
+![SparkEditor — ImGui-based visual editor](https://raw.githubusercontent.com/Krilliac/SparkEngine/614bca17b41ef0d4c9b645cc1a020b070e7e023a/docs/screenshots/editor-overview.png)
 
 *SparkEditor default layout with the Spark Professional theme. Open more panels from the Window menu.*
 
@@ -20,7 +20,7 @@
 | Windows 11 x64 | `stable-v1` target — blocked/uncertified | MSVC v143 (VS 2022) |
 | Windows 10 x64 | Documented development path — outside `stable-v1` | MSVC development toolchains |
 | Linux x64 | Experimental | GCC 13+, Clang 17+ |
-| macOS 11+ | Experimental | Apple Clang with C++23 |
+| macOS 13.3+ | Experimental | Apple Clang with C++23 |
 
 See [System Requirements](System-Requirements) for minimum and
 recommended hardware per platform (CPU, RAM, GPU, VRAM), runtime resource
@@ -36,7 +36,7 @@ footprint, and the build toggles that move the needle.
 - **Animation** — Skeletal animation, state machines, multi-layer blending, IK (two-bone, look-at, FABRIK), root motion, retargeting, ragdoll blending, cloth simulation, [cinematic sequencer](Cinematic-Sequencer), FBX/glTF import.
 - **Scripting** — Experimental AngelScript integration includes hot reload, lifecycle callbacks, partial engine bindings, and client/server-oriented source paths. [Visual scripting](Visual-Scripting), Lua-related source paths, and the [mod system](Mod-System) are implementation inventory, not certified support.
 - **Networking** — UDP client/server, entity replication, client-side prediction, lag compensation (hitbox rewinding), delta snapshots. [HeroEngine-inspired MMO architecture](Area-Server-Architecture) with AreaServers, WorldServer, seamless entity migration, and dynamic load balancing.
-- **Editor** — ImGui-powered visual editor with 65 `*Panel.h` classes in the source inventory; registration and default visibility are separate. It includes scene hierarchy, inspector, gizmos, [Shader Graph](Shader-Graph), [visual scripting](Visual-Scripting), and other experimental tooling. Required command-backed world editing and undo coverage are inside the release profile but remain blocked; collaborative editing stays outside it.
+- **Editor** — ImGui-powered visual editor with 64 `*Panel.h` classes in the source inventory; registration and default visibility are separate. It includes scene hierarchy, inspector, gizmos, [Shader Graph](Shader-Graph), [visual scripting](Visual-Scripting), and other experimental tooling. Required command-backed world editing and undo coverage are inside the release profile but remain blocked; collaborative editing stays outside it.
 
 ## Get the Source
 
@@ -73,7 +73,7 @@ Pick the path that matches your role:
 - [Build Guide](Build-Guide) and [Dependencies](Dependencies)
 - [Browse full wiki index](_Sidebar)
 - [API Reference](API-Reference)
-- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/docs/README.md)
+- [Documentation Index](https://github.com/Krilliac/SparkEngine/blob/614bca17b41ef0d4c9b645cc1a020b070e7e023a/docs/README.md)
 
 ## Code Quality
 
@@ -89,18 +89,18 @@ See [Contributing](Contributing) for the full pre-commit checklist.
 
 ## License
 
-SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/2b03dc7971488b003beb97b965207c1b5d3cde49/LICENSE) — no royalties, no fees, anti-plagiarism protected.
+SparkEngine is licensed under the [Spark Open License](https://github.com/Krilliac/SparkEngine/blob/614bca17b41ef0d4c9b645cc1a020b070e7e023a/LICENSE) — no royalties, no fees, anti-plagiarism protected.
 
 ## Project Statistics
 
 <!-- AUTO:stats -->
 | Metric | Count |
 |--------|-------|
-| Header files | 1005 |
-| Struct declarations in 17 component headers | 79 |
-| Engine System Classes | 75 |
+| Header files | 1120 |
+| Struct declarations in 17 component headers | 81 |
+| Engine System Classes | 76 |
 | `*Panel.h` class inventory | 64 |
-| Test-bearing `.cpp`/`.mm` files | 604 |
-| Source-level test definitions | 7328 |
-| Wiki pages | 201 |
+| Test-bearing `.cpp`/`.mm` files | 745 |
+| Source-level test definitions | 8649 |
+| Wiki pages | 206 |
 <!-- /AUTO:stats -->
